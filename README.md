@@ -1,6 +1,6 @@
 ### To stay up to date with the latest information from me about the current/new projects in the repository, make sure to visit(https://www.linkedin.com/in/nathan-reid-b69522452/) and show some love thank you.
 
-### If you have any questions on how to use any of my progams/projects than simply just message me on LinkedIn i will be using this frequently with git hub so visit my Linkedin above. When messaging be sure to mention the progam/project you are talking about, Thank you.
+### If you have any questions on how to use any of my progams/projects than simply just message me on LinkedIn i will be using this frequently with git hub so visit my Linkedin above. When messaging be sure to mention the progam/project you are talking about, thank you.
 
 # Instructions to install the program.
 #### 1. Click on the program  zip folder you want to install(NS File directory).
